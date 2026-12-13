@@ -264,7 +264,7 @@ def render(*, title, desc, eyebrow, h1, sub, ver, date, app_name, pdf, toc, sect
 <title>__TITLE__</title>
 <meta name="description" content="__DESC__">
 <meta name="author" content="김만민 건축사 · ㈜대성건축사사무소">
-<meta name="theme-color" content="__MHB__"><meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="__MHC__"><meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="./assets/fonts/manmin-fonts.css">
 <style>:root{--mh-a:__MHA__;--mh-b:__MHB__;--mh-c:__MHC__;--mh-accent:__MHACC__;--mh-shadow:__MHSH__;--mh-btn-ink:__MHINK__;--mh-veil:__MHVEIL__;--mh-bp:__MHBP__}
 __CSS__</style>
