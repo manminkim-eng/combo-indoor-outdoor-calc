@@ -1,5 +1,10 @@
 # 🔴 겸용 펌프 용량 계산서 — 옥내소화전 + 옥외소화전 · **Ver 5.1 (v5.1.0)**
 
+## v6.1.18 (2026-12-26) — Google Fonts 연결에서 Noto Sans KR 삭제
+
+- Pretendard(MM-FONT)와 겹쳐 실제로 쓰이지 않던 Google Noto Sans KR 연결을 뺐다(JetBrains Mono · Orbitron 그대로). 화면 · 인쇄 · 계산 변경 없음.
+- sw 캐시명 v6.1.18.
+
 ## v6.1.17 (2026-12-26) — 글꼴 불러오기 통일(공통 원본 MM-FONT v1.0)
 
 - Pretendard 정적 전체 파일(굵기마다 약 0.8 MB) → 홈피와 같은 가변 동적 서브셋: 화면에 나온 글자의 조각만 받는다. ⚠ ✓ − ₀ 같은 기호는 공식 Pretendard Std 파일에서 그 글자가 나올 때만 받는다.
