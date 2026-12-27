@@ -1,5 +1,9 @@
 # 🔴 겸용 펌프 용량 계산서 — 옥내소화전 + 옥외소화전 · **Ver 5.1 (v5.1.0)**
 
+## v6.1.19 (2026-12-27) — 로컬 대체 글꼴 보정
+
+- 로컬 대체 글꼴(Noto Sans KR Local)은 Pretendard 가 열리면 더 이상 내려받지 않는다. 오프라인 · CDN 차단 때는 그대로 대체한다. 계산 · 법령 글 변경 없음.
+
 ## v6.1.18 (2026-12-26) — Google Fonts 연결에서 Noto Sans KR 삭제
 
 - Pretendard(MM-FONT)와 겹쳐 실제로 쓰이지 않던 Google Noto Sans KR 연결을 뺐다(JetBrains Mono · Orbitron 그대로). 화면 · 인쇄 · 계산 변경 없음.
